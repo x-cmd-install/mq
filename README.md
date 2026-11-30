@@ -14,11 +14,11 @@ x install mq
 
 ## Code insight
 
-Total: **255,313** lines of code across **488** files in the top 5 languages.
+Total: **255,512** lines of code across **488** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 213,262 | 4,696 | 18,668 | 435 |
+| Rust | 213,461 | 4,695 | 18,682 | 435 |
 | Html | 10,005 | 5 | 21 | 4 |
 | Json | 7,184 | 0 | 2 | 20 |
 | Yaml | 6,612 | 0 | 1,720 | 8 |
@@ -42,18 +42,18 @@ Total: **255,313** lines of code across **488** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 2656 · **Open PRs**: 6 · **Closed issues**: 225 · **Open issues**: 8 · **Commits**: 8891
+- **Releases**: 87 · **Merged PRs**: 2657 · **Open PRs**: 3 · **Closed issues**: 225 · **Open issues**: 8 · **Commits**: 8894
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 298 | 6 | 15 | 2 | 479 |
-| last60d | 2026-09-30 | 4 | 511 | 6 | 27 | 2 | 1130 |
-| 90d | 2026-08-31 | 8 | 714 | 6 | 35 | 2 | 1713 |
-| last180d | 2026-06-02 | 20 | 1110 | 6 | 79 | 5 | 2534 |
-| 360d | 2025-12-04 | 46 | 1866 | 6 | 178 | 8 | 4113 |
-| last720d | 2024-12-09 | 87 | 2656 | 6 | 225 | 8 | 8891 |
+| 30d | 2026-10-31 | 2 | 286 | 3 | 15 | 2 | 481 |
+| last60d | 2026-10-01 | 4 | 507 | 3 | 27 | 2 | 1132 |
+| 90d | 2026-09-01 | 8 | 711 | 3 | 32 | 2 | 1715 |
+| last180d | 2026-06-03 | 20 | 1106 | 3 | 79 | 5 | 2536 |
+| 360d | 2025-12-05 | 46 | 1863 | 3 | 178 | 8 | 4115 |
+| last720d | 2024-12-10 | 87 | 2657 | 3 | 225 | 8 | 8894 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for mq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:43:11Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:39:18Z._
