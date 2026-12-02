@@ -33,27 +33,27 @@ Total: **255,970** lines of code across **489** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.2` (2026-11-20)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 1,094 · **Forks**: 24 · **Open issues**: 233 · **Contributors**: 12
+- **Stars**: 1,094 · **Forks**: 24 · **Open issues**: 234 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 2673 · **Open PRs**: 5 · **Closed issues**: 225 · **Open issues**: 8 · **Commits**: 8932
+- **Releases**: 87 · **Merged PRs**: 2678 · **Open PRs**: 7 · **Closed issues**: 227 · **Open issues**: 7 · **Commits**: 8942
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 287 | 5 | 15 | 2 | 503 |
-| last60d | 2026-10-02 | 4 | 518 | 5 | 27 | 2 | 1154 |
-| 90d | 2026-09-02 | 8 | 722 | 5 | 32 | 2 | 1737 |
-| last180d | 2026-06-04 | 20 | 1119 | 5 | 79 | 5 | 2558 |
-| 360d | 2025-12-06 | 45 | 1868 | 5 | 178 | 8 | 4137 |
-| last720d | 2024-12-11 | 87 | 2673 | 5 | 225 | 8 | 8932 |
+| 30d | 2026-11-02 | 2 | 279 | 7 | 17 | 1 | 508 |
+| last60d | 2026-10-03 | 4 | 514 | 7 | 29 | 1 | 1159 |
+| 90d | 2026-09-03 | 8 | 723 | 7 | 34 | 1 | 1742 |
+| last180d | 2026-06-05 | 20 | 1122 | 7 | 79 | 4 | 2563 |
+| 360d | 2025-12-07 | 45 | 1870 | 7 | 180 | 7 | 4142 |
+| last720d | 2024-12-12 | 87 | 2678 | 7 | 227 | 7 | 8942 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for mq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:28:12Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:18:12Z._
