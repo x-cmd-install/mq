@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: mq
   visiblename: mq
-  version: 0.10.2
+  version: 0.11.1
   origversion: null
   status: newest
   summary: Jq-like command-line tool for markdown processing
@@ -38,3 +38,12 @@
     - MIT
   categories:
     - textproc
+- repo: scoop
+  subrepo: main
+  binname: mq
+  visiblename: mq
+  version: 0.11.1
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
