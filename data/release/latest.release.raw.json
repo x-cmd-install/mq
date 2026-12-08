@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8142,
       "digest": "sha256:ef4d622b744c9982556df54aae6f174ca4ab0dbf15489eda895ecad7c0940241",
-      "download_count": 22,
+      "download_count": 28,
       "created_at": "2026-12-05T13:14:20Z",
       "updated_at": "2026-12-05T13:14:20Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9976192,
       "digest": "sha256:5aa63ab581b288d697bff7509b7e9cc39109936600ca21532e7acc4b6cc34172",
-      "download_count": 24,
+      "download_count": 35,
       "created_at": "2026-12-05T13:14:20Z",
       "updated_at": "2026-12-05T13:14:21Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-aarch64-apple-darwin"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10028032,
       "digest": "sha256:c21940565e59920ae15c7a000b251e33b481e743a8382a1630951e37dfeb40f5",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-05T13:14:21Z",
       "updated_at": "2026-12-05T13:14:22Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-aarch64-pc-windows-msvc.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10665048,
       "digest": "sha256:d055ddaa99f06c579d228cf1baf3a3a77e811266865437645b8de4777182c1b4",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-05T13:14:25Z",
       "updated_at": "2026-12-05T13:14:26Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-aarch64-unknown-linux-musl"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 7882752,
       "digest": "sha256:18aa5977cf358754cd505546cac6a595e9498b71897c6cfca27239f239b73b42",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-05T13:14:27Z",
       "updated_at": "2026-12-05T13:14:27Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-check-x86_64-pc-windows-msvc.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8694736,
       "digest": "sha256:6206763a743b1c0cd05f808b4ccea4f983f11e2001fc8ac94836b672abfefae2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-05T13:14:29Z",
       "updated_at": "2026-12-05T13:14:30Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-check-x86_64-unknown-linux-gnu"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 14071472,
       "digest": "sha256:ae635c2da4b4981b4f9636e5ab4ea02a1068d92d2040b5338bf5330b56a425cb",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-05T13:14:20Z",
       "updated_at": "2026-12-05T13:14:21Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-crawl-aarch64-apple-darwin"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 15688704,
       "digest": "sha256:a724ed11b6929feefd129f87a0b31eb59855f82a6ec6ebbb206522db22875429",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-05T13:14:27Z",
       "updated_at": "2026-12-05T13:14:28Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-crawl-x86_64-pc-windows-msvc.exe"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 13232640,
       "digest": "sha256:d6afb55ac0859168139588c57309de610b60a594698e70837309b19a83c82b98",
-      "download_count": 17,
+      "download_count": 22,
       "created_at": "2026-12-05T13:14:28Z",
       "updated_at": "2026-12-05T13:14:28Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-dbg-x86_64-pc-windows-msvc.exe"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 14522800,
       "digest": "sha256:320dd4b1b6a0b450e16fdc2530a9623084f2a755558c6592d4a0cc9f50f0ab49",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-05T13:14:30Z",
       "updated_at": "2026-12-05T13:14:30Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-dbg-x86_64-unknown-linux-gnu"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 1273688,
       "digest": "sha256:5ce4a4fff12c4529653c2c2aee5210376cd4d94b841eed1bbd275d84a51e51f3",
-      "download_count": 27,
+      "download_count": 53,
       "created_at": "2026-12-05T13:14:30Z",
       "updated_at": "2026-12-05T13:14:30Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-fmt-x86_64-unknown-linux-gnu"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 10370112,
       "digest": "sha256:47f3bc634835a6acc30c50a469d513ef54d04cda9d94250cd327b767147eb0d1",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-05T13:14:21Z",
       "updated_at": "2026-12-05T13:14:22Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lsp-aarch64-apple-darwin"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 12164608,
       "digest": "sha256:ae1948892aa05399cc93660b9c611e870177519106bd2536d0853d672025d3d1",
-      "download_count": 17,
+      "download_count": 22,
       "created_at": "2026-12-05T13:14:28Z",
       "updated_at": "2026-12-05T13:14:29Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lsp-x86_64-pc-windows-msvc.exe"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 13361992,
       "digest": "sha256:47843907e4f48891b87951603a8741dd19ad7f89e180d39c1b4992aadbd81ff2",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-05T13:14:30Z",
       "updated_at": "2026-12-05T13:14:31Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lsp-x86_64-unknown-linux-gnu"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 11592704,
       "digest": "sha256:22189e14bc075b6f00368c00226d7b7c8d6b91370265d5857f9aaf91b8dc83a2",
-      "download_count": 42,
+      "download_count": 50,
       "created_at": "2026-12-05T13:14:28Z",
       "updated_at": "2026-12-05T13:14:29Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-x86_64-pc-windows-msvc.exe"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 12917808,
       "digest": "sha256:ed1519cd8ee8f95c8c99a4ca85f0341a1fde71206df3fa6e35f71d95f95190a2",
-      "download_count": 88,
+      "download_count": 162,
       "created_at": "2026-12-05T13:14:31Z",
       "updated_at": "2026-12-05T13:14:31Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-x86_64-unknown-linux-gnu"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 13057712,
       "digest": "sha256:0ef70405900a0fa2b08c478d261fbf9237915b065c4aa22b83097622c33c0f96",
-      "download_count": 7,
+      "download_count": 15,
       "created_at": "2026-12-05T13:14:33Z",
       "updated_at": "2026-12-05T13:14:33Z",
       "browser_download_url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-x86_64-unknown-linux-musl"
