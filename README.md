@@ -14,11 +14,11 @@ x install mq
 
 ## Code insight
 
-Total: **263,701** lines of code across **497** files in the top 5 languages.
+Total: **263,671** lines of code across **500** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 221,216 | 4,799 | 19,368 | 444 |
+| Rust | 221,186 | 4,798 | 19,377 | 447 |
 | Html | 10,593 | 5 | 53 | 4 |
 | Json | 6,768 | 0 | 2 | 20 |
 | Yaml | 6,589 | 0 | 1,716 | 8 |
@@ -33,27 +33,27 @@ Total: **263,701** lines of code across **497** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.1` (2026-12-05)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 1,093 · **Forks**: 29 · **Open issues**: 260 · **Contributors**: 18
+- **Stars**: 1,093 · **Forks**: 30 · **Open issues**: 261 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 2760 · **Open PRs**: 6 · **Closed issues**: 240 · **Open issues**: 20 · **Commits**: 9223
+- **Releases**: 89 · **Merged PRs**: 2766 · **Open PRs**: 5 · **Closed issues**: 242 · **Open issues**: 19 · **Commits**: 9246
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 269 | 6 | 18 | 14 | 547 |
-| last60d | 2026-10-13 | 5 | 553 | 6 | 42 | 14 | 1204 |
-| 90d | 2026-09-13 | 9 | 762 | 6 | 45 | 14 | 1806 |
-| last180d | 2026-06-15 | 20 | 1169 | 6 | 78 | 15 | 2691 |
-| 360d | 2025-12-17 | 46 | 1893 | 6 | 193 | 20 | 4276 |
-| last720d | 2024-12-22 | 89 | 2760 | 6 | 240 | 20 | 9223 |
+| 30d | 2026-11-13 | 3 | 259 | 5 | 20 | 13 | 387 |
+| last60d | 2026-10-14 | 5 | 553 | 5 | 44 | 13 | 1065 |
+| 90d | 2026-09-14 | 9 | 760 | 5 | 47 | 13 | 1721 |
+| last180d | 2026-06-16 | 20 | 1171 | 5 | 79 | 14 | 2642 |
+| 360d | 2025-12-18 | 46 | 1898 | 5 | 195 | 19 | 4239 |
+| last720d | 2024-12-23 | 89 | 2766 | 5 | 242 | 19 | 9246 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for mq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:50:01Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:53:34Z._
