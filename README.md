@@ -14,12 +14,12 @@ x install mq
 
 ## Code insight
 
-Total: **274,099** lines of code across **509** files in the top 5 languages.
+Total: **274,260** lines of code across **509** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 224,165 | 4,832 | 19,613 | 453 |
-| Json | 14,008 | 0 | 2 | 23 |
+| Rust | 224,468 | 4,829 | 19,710 | 453 |
+| Json | 13,866 | 0 | 2 | 23 |
 | Html | 10,593 | 5 | 53 | 4 |
 | Yaml | 6,796 | 0 | 1,772 | 8 |
 | Tsx | 4,468 | 66 | 350 | 21 |
@@ -38,22 +38,22 @@ Total: **274,099** lines of code across **509** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,100 · **Forks**: 30 · **Open issues**: 261 · **Contributors**: 19
+- **Stars**: 1,100 · **Forks**: 32 · **Open issues**: 265 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 2795 · **Open PRs**: 9 · **Closed issues**: 247 · **Open issues**: 14 · **Commits**: 9337
+- **Releases**: 89 · **Merged PRs**: 2803 · **Open PRs**: 6 · **Closed issues**: 249 · **Open issues**: 16 · **Commits**: 9358
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 208 | 9 | 24 | 9 | 449 |
-| last60d | 2026-10-19 | 5 | 544 | 9 | 40 | 9 | 1127 |
-| 90d | 2026-09-19 | 9 | 756 | 9 | 51 | 9 | 1783 |
-| last180d | 2026-06-21 | 20 | 1180 | 9 | 81 | 10 | 2704 |
-| 360d | 2025-12-23 | 44 | 1914 | 9 | 200 | 14 | 4301 |
-| last720d | 2024-12-28 | 89 | 2795 | 9 | 247 | 14 | 9337 |
+| 30d | 2026-11-19 | 3 | 205 | 6 | 26 | 11 | 462 |
+| last60d | 2026-10-20 | 5 | 543 | 6 | 42 | 11 | 1140 |
+| 90d | 2026-09-20 | 9 | 758 | 6 | 53 | 11 | 1796 |
+| last180d | 2026-06-22 | 19 | 1181 | 6 | 83 | 12 | 2717 |
+| 360d | 2025-12-24 | 44 | 1920 | 6 | 202 | 16 | 4314 |
+| last720d | 2024-12-29 | 89 | 2803 | 6 | 249 | 16 | 9358 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for mq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:27:22Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:01:06Z._
