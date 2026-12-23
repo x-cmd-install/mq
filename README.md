@@ -14,14 +14,14 @@ x install mq
 
 ## Code insight
 
-Total: **275,169** lines of code across **513** files in the top 5 languages.
+Total: **275,190** lines of code across **513** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 225,179 | 4,833 | 19,809 | 457 |
+| Rust | 225,193 | 4,833 | 19,810 | 457 |
 | Json | 13,866 | 0 | 2 | 23 |
 | Html | 10,789 | 5 | 36 | 4 |
-| Yaml | 6,796 | 0 | 1,772 | 8 |
+| Yaml | 6,803 | 0 | 1,776 | 8 |
 | Tsx | 4,468 | 66 | 350 | 21 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **275,169** lines of code across **513** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 1,102 · **Forks**: 34 · **Open issues**: 267 · **Contributors**: 23
+- **Stars**: 1,103 · **Forks**: 34 · **Open issues**: 267 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 2817 · **Open PRs**: 8 · **Closed issues**: 255 · **Open issues**: 12 · **Commits**: 9402
+- **Releases**: 90 · **Merged PRs**: 2823 · **Open PRs**: 12 · **Closed issues**: 257 · **Open issues**: 10 · **Commits**: 9414
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 202 | 8 | 32 | 7 | 383 |
-| last60d | 2026-10-23 | 6 | 526 | 8 | 45 | 7 | 1038 |
-| 90d | 2026-09-23 | 10 | 729 | 8 | 59 | 7 | 1638 |
-| last180d | 2026-06-25 | 19 | 1184 | 8 | 86 | 7 | 2705 |
-| 360d | 2025-12-27 | 45 | 1926 | 8 | 208 | 12 | 4282 |
-| last720d | 2025-01-01 | 90 | 2817 | 8 | 255 | 12 | 9402 |
+| 30d | 2026-11-23 | 3 | 200 | 12 | 30 | 6 | 389 |
+| last60d | 2026-10-24 | 6 | 524 | 12 | 45 | 6 | 1044 |
+| 90d | 2026-09-24 | 9 | 721 | 12 | 60 | 6 | 1644 |
+| last180d | 2026-06-26 | 19 | 1188 | 12 | 87 | 6 | 2711 |
+| 360d | 2025-12-28 | 45 | 1932 | 12 | 210 | 10 | 4288 |
+| last720d | 2025-01-02 | 90 | 2823 | 12 | 257 | 10 | 9414 |
 
 ## Release assets
 
@@ -132,6 +132,14 @@ Total: **275,169** lines of code across **513** files in the top 5 languages.
 | [mq-x86_64-unknown-linux-musl.deb](https://github.com/harehare/mq/releases/download/v0.12.0/mq-x86_64-unknown-linux-musl.deb) | 4.5 MiB | `native/linux/x64/musl` |
 | [mq-x86_64-unknown-linux-musl.rpm](https://github.com/harehare/mq/releases/download/v0.12.0/mq-x86_64-unknown-linux-musl.rpm) | 4.9 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/mq). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.12.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -141,4 +149,4 @@ Install metadata for mq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:25:33Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:11:46Z._
